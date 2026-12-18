@@ -23,3 +23,5 @@ What is the project useful for?
 "Everyone decides for themselves." - Everyone finds meaning on their own.
 
 Briefly# Test Merger: The goal is to merge tests. (Turn several into one).
+
+https://github.com/RusSun/Ruslan/blob/main/README.md
